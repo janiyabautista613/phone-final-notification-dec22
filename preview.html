@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Final Notification — Your Phone at 3%</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    min-height: 100vh; display: grid; place-items: center; padding: 40px 20px;
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: radial-gradient(900px 600px at 20% 0%, #2b1a4d 0%, transparent 60%),
+                radial-gradient(800px 600px at 90% 100%, #0d3b4c 0%, transparent 55%),
+                #0b0b14; color: #f4f2ff;
+  }
+  .phone {
+    width: min(380px, 100%); border-radius: 48px; padding: 14px;
+    background: linear-gradient(160deg, #3a3a48, #15151f 60%);
+    box-shadow: 0 40px 90px rgba(0,0,0,.65), inset 0 0 0 2px rgba(255,255,255,.08);
+  }
+  .screen {
+    border-radius: 38px; overflow: hidden; padding: 26px 20px 34px; min-height: 640px;
+    background: linear-gradient(175deg, #241243 0%, #101a3a 55%, #06222b 100%);
+    display: flex; flex-direction: column;
+  }
+  .status { display: flex; justify-content: space-between; align-items: center; font-size: 14px; font-weight: 600; }
+  .battery { display: inline-flex; align-items: center; gap: 7px; color: #ff5d5d; }
+  .cell { width: 30px; height: 15px; border: 1.5px solid rgba(255,255,255,.65); border-radius: 4px; padding: 2px; position: relative; }
+  .cell::after { content: ""; position: absolute; right: -5px; top: 3px; width: 3px; height: 7px; border-radius: 2px; background: rgba(255,255,255,.65); }
+  .fill { width: 12%; height: 100%; border-radius: 2px; background: #ff4545; }
+  .clock { text-align: center; margin: 52px 0 6px; font-size: 76px; font-weight: 200; letter-spacing: -2px; }
+  .date { text-align: center; color: rgba(244,242,255,.75); font-size: 16px; margin-bottom: 44px; }
+  .note {
+    background: rgba(255,255,255,.14); backdrop-filter: blur(14px);
+    border: 1px solid rgba(255,255,255,.16); border-radius: 24px; padding: 18px;
+    box-shadow: 0 18px 40px rgba(0,0,0,.35);
+  }
+  .note-head { display: flex; justify-content: space-between; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: rgba(244,242,255,.7); margin-bottom: 10px; }
+  .note-head b { color: #ffb3b3; }
+  .line { font-size: 21px; line-height: 1.45; font-weight: 550; }
+  .meta { margin-top: auto; text-align: center; color: rgba(244,242,255,.65); font-size: 13px; line-height: 1.7; }
+  .meta b { color: #8ef0c8; font-weight: 700; }
+  .bar { width: 134px; height: 5px; border-radius: 3px; background: rgba(255,255,255,.85); margin: 22px auto 0; }
+</style>
+</head>
+<body>
+  <main class="phone" aria-label="Phone lock screen at three percent battery">
+    <section class="screen">
+      <div class="status"><span>11:47</span>
+        <span class="battery">3% <span class="cell"><span class="fill" style="display:block"></span></span></span>
+      </div>
+      <div class="clock">11:47</div>
+      <div class="date">Tuesday, December 22</div>
+      <article class="note">
+        <div class="note-head"><b>Final notification</b><span>now</span></div>
+        <p class="line">At 3%, this is my final notification: your screen time is up 400%, so my death is officially a wellness intervention.</p>
+      </article>
+      <p class="meta">One sentence · <b>117 / 140 characters</b><br>Gate: UTF-8 text, 1–140 characters</p>
+      <div class="bar"></div>
+    </section>
+  </main>
+</body>
+</html>
